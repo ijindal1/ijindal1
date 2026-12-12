@@ -15,4 +15,6 @@ Previously helped build [Julep](https://github.com/julep-ai/julep), an open-sour
 
 Now experimenting with MCPs so people can discover themselves — starting with [memories.new](https://memories.new).
 
+**[Jaunt](https://github.com/ijindal1/jaunt)** turns Python signatures and docstrings into working code with Codex. [Diwank](https://github.com/creatorrr) develops the upstream project.
+
 [ishita.space](https://ishita.space) · [𝕏](https://x.com/IshitaJindal17) · ishita@memory.store
